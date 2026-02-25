@@ -42,6 +42,30 @@
   animation: scrollBackground 20s linear infinite;
 }
 
+.container-for-video-container::after {
+  content: "";
+  position: absolute;
+  width: 90vmin;
+  height: 90vmin;
+  background: repeating-conic-gradient(#ffcc00 0deg 8deg, #ff9900 8deg 22deg);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: spinRays 20s linear infinite;
+  mask-image: radial-gradient(circle at center, black 40%, black 55%, transparent 75%);
+  z-index: 0;
+  opacity: 0.7;
+  filter: blur(2px);
+}
+
+@keyframes spinRays {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  } to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
 @keyframes scrollBackground {
   from {
     background-position: 0 0;
