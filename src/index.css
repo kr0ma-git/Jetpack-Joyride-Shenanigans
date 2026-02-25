@@ -45,8 +45,8 @@
 .container-for-video-container::after {
   content: "";
   position: absolute;
-  width: 90vmin;
-  height: 90vmin;
+  width: 100vmin;
+  height: 100vmin;
   background: repeating-conic-gradient(#ffcc00 0deg 8deg, #ff9900 8deg 22deg);
   top: 50%;
   left: 50%;
