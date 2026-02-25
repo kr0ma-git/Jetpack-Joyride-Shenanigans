@@ -1,5 +1,3 @@
-I got a little too bored.
+## I got a little too bored.
 
-Hosted Website:
-
-### kanyejoyride.dcism.org
+[Click here for the hosted website](kanyejoyride.dcism.org)
