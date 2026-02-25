@@ -1,3 +1,3 @@
 ## I got a little too bored.
 
-[Click here for the hosted website](kanyejoyride.dcism.org)
+[Click here for the hosted website](http://kanyejoyride.dcism.org)
